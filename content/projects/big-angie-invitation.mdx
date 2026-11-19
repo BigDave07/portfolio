@@ -1,0 +1,28 @@
+---
+title: "Big Angie's Birthday: Bridgerton-style invitation"
+summary: A Bridgerton-inspired birthday invitation site with a cinematic curtain-and-envelope intro and an RSVP form that writes straight into a Google Sheet.
+category: Web / Creative
+metric: Single-page site with no backend, RSVPs land in a Google Sheet
+stack: [HTML, CSS, JavaScript, Google Apps Script, Google Sheets]
+year: "2026"
+live: https://big-angie.vercel.app
+repo: https://github.com/BigDave07/big-angie-invitation
+preview: /projects/big-angie.mp4
+poster: /projects/big-angie.jpg
+previewShape: phone
+order: 7
+featured: false
+---
+
+## What it is
+
+A birthday invitation I built for a friend, styled like a Bridgerton "Dearest Gentle Reader" letter.
+Guests open the page to a curtain reveal and a 3D envelope they tap to open, then land on the
+invitation details, attire guides and an RSVP form.
+
+## Technical highlights
+
+- **Cinematic intro.** Curtains, title cards and the envelope are staged as timed CSS scenes with blur and scale transitions, plus a canvas particle layer. It respects `prefers-reduced-motion`.
+- **No backend.** The RSVP form posts to a Google Apps Script web app that appends each response as a row in a Google Sheet.
+- **Safe by default.** The script trims input length and escapes values starting with `=`, `+`, `-` or `@`, so guests can't inject spreadsheet formulas.
+- **One file.** The whole front end is a single static HTML file, so it deploys anywhere.
