@@ -10,7 +10,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: { absolute: "About David Oladipupo | Software Engineer in Regina, SK" },
   description:
-    "About David Oladipupo: software engineer and technical cofounder of Synvora and founder of Pickup, finishing Computer Science at the University of Regina in December 2026, with software engineering internships at Pinterest, Google and Farm Credit Canada.",
+    "About David Oladipupo: software engineer and technical cofounder of Synvora, finishing Computer Science at the University of Regina in December 2026, with an AI engineering internship at Zetheta Algorithms.",
   alternates: { canonical: "/about" },
   openGraph: { url: "/about", type: "profile", title: "About David Oladipupo", description: site.seo.description },
 };
@@ -21,8 +21,8 @@ const label = "font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--col
 const stats = [
   { value: "39+", label: "screens in the Synvora iOS app, shipped solo" },
   { value: "<4 mo", label: "from empty repo to App Store launch" },
-  { value: "30+", label: "customer discovery calls for Pickup" },
-  { value: "3", label: "software engineering internships: Pinterest, Google and Farm Credit Canada" },
+  { value: "108", label: "curated Canada-available products in the Synvora database" },
+  { value: "7", label: "IBM certificates, including the Machine Learning Professional Certificate" },
 ];
 
 export default function AboutPage() {
@@ -65,7 +65,7 @@ export default function AboutPage() {
           <Reveal>
             <p className={label}>Software engineer / technical cofounder</p>
             <h2 className="mt-3 max-w-2xl font-serif text-4xl leading-tight sm:text-5xl">
-              I build AI products, from the first customer call to the App Store.
+              I build AI products, from an empty repo to the App Store.
             </h2>
             <div className="mt-6 max-w-2xl space-y-4 text-[16px] leading-8 text-[var(--color-muted)]">
               {site.bio.map((p) => (
@@ -82,10 +82,10 @@ export default function AboutPage() {
               {[
                 ["Who", `${site.fullName}, ${site.role.toLowerCase()} and technical cofounder`],
                 ["Based in", `${site.seo.city}, ${site.seo.region}, Canada (open to relocation)`],
-                ["Founded", "Synvora (AI skincare app, cofounder) and Pickup (AI voice intake agent)"],
+                ["Founded", "Synvora (AI skincare app, cofounder and technical lead)"],
                 ["Builds with", "TypeScript, Python, React Native, Next.js, Supabase and the Claude API"],
                 ["Studying", `Computer Science, ${site.seo.university}, graduating December 2026`],
-                ["Experience", "Software engineering internships at Pinterest, Google and Farm Credit Canada"],
+                ["Experience", "AI engineering internship at Zetheta Algorithms (Oct to Dec 2025)"],
                 ["Looking for", "Software engineering and AI engineering roles"],
               ].map(([k, v]) => (
                 <div key={k} className="contents">
