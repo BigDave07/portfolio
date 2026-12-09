@@ -13,14 +13,12 @@ export const ids = {
   person: abs("/#person"),
   website: abs("/#website"),
   synvora: abs("/#synvora"),
-  pickup: abs("/#pickup"),
 };
 
 const portrait = abs("/ai/portrait.jpg");
 
 const orgs = [
   { "@type": "Organization", "@id": ids.synvora, name: "Synvora", url: "https://synvoraskin.com", description: "Consumer skincare AI app (iOS and web).", founder: { "@id": ids.person } },
-  { "@type": "Organization", "@id": ids.pickup, name: "Pickup", url: "https://trypickup.dev", description: "Multi-tenant AI voice intake agent for law firms and local service businesses.", founder: { "@id": ids.person } },
 ];
 
 const person = {
@@ -36,11 +34,11 @@ const person = {
   knowsAbout: site.seo.knowsAbout,
   award: getAwards().map((a) => `${a.result}, ${a.title}`),
   sameAs: [site.links.github, site.links.linkedin],
-  worksFor: [{ "@id": ids.synvora }, { "@id": ids.pickup }],
+  worksFor: [{ "@id": ids.synvora }],
   affiliation: { "@type": "EducationalOrganization", name: site.seo.university },
 };
 
-/** Sitewide graph: who David is, the site, and the two companies he founded. Rendered once in the layout. */
+/** Sitewide graph: who David is, the site, and Synvora, the company he cofounded. Rendered once in the layout. */
 export const siteGraph = {
   "@context": "https://schema.org",
   "@graph": [

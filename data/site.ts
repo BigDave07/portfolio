@@ -9,23 +9,23 @@ export const site = {
   role: "Software Engineer & AI Builder",
   /** One-line positioning statement, used for metadata / OG. */
   tagline:
-    "Software engineer and technical cofounder shipping AI products end to end: a Claude-powered iOS app and a multi-tenant AI voice agent.",
+    "Software engineer and technical cofounder shipping AI products end to end, including a Claude-powered iOS app live on the App Store.",
 
   /** Hero content. headline renders 2 lines with a kinetic reveal; keep it 2 lines at desktop. */
   hero: {
     eyebrow: "Open to SWE / AI engineering roles",
     headline: ["Hi, I'm David.", "I build AI products."],
     subtext:
-      "Technical cofounder of Synvora and founder of Pickup. I take AI products from customer discovery to production. Computer Science at the University of Regina, Dec 2026.",
+      "Technical cofounder of Synvora. I take AI products from an empty repo to production. Computer Science at the University of Regina, Dec 2026.",
   },
 
   /** Search / social metadata. Titles stay under ~60 chars, descriptions under ~160. */
   seo: {
     title: "David Oladipupo | Software Engineer & AI Builder in Regina, Canada",
     description:
-      "David Oladipupo is a software engineer and technical cofounder in Regina, Canada, building AI products end to end, including the Synvora iOS app and Pickup voice agent.",
+      "David Oladipupo is a software engineer and technical cofounder in Regina, Canada, building AI products end to end, including the Synvora iOS app and its Claude-powered backend.",
     /** ISO date of the last meaningful content update; feeds the sitemap. Bump when you change the site's content. */
-    updated: "2026-11-16",
+    updated: "2026-12-09",
     /** Topics David can credibly be associated with (Person schema `knowsAbout`). Facts from the resume only. */
     knowsAbout: [
       "AI engineering",
@@ -54,8 +54,8 @@ export const site = {
   hud: {
     headline: ["I build AI products", "& ship them end to end."],
     now: [
-      { label: "Building", value: "Pickup, an AI voice intake agent" },
-      { label: "Shipped", value: "Synvora, live on the App Store" },
+      { label: "Building", value: "Synvora, an AI skincare app" },
+      { label: "Shipped", value: "Synvora: Skin AI Face Scan, live on the App Store" },
       { label: "Studying", value: "Computer Science, U of Regina, Dec 2026" },
       { label: "Open to", value: "SWE + AI engineering roles" },
     ],
@@ -71,10 +71,10 @@ export const site = {
   /** 2-3 sentence bio for the About section. */
   bio: [
     "I'm a software engineer and technical cofounder who ships production systems end to end. At Synvora I built the whole product solo: a 39+ screen React Native iOS app, a Next.js site, and a multi-stage Claude backend on Supabase Edge Functions, from empty repo to the App Store in under four months.",
-    "I'm also building Pickup, a multi-tenant AI receptionist for law firms and local businesses, validated through 30+ customer discovery calls. I've interned as a software engineer at Pinterest (2024), Google (2025) and Farm Credit Canada (2025 to 2026). I'm finishing my Computer Science degree at the University of Regina (December 2026) and I'm open to SWE and AI engineering roles.",
+    "I have a strong foundation in Python, machine learning, deep learning, NLP and backend development, and I interned as an AI engineer at Zetheta Algorithms building LLM and RAG applications. I'm finishing my Computer Science degree at the University of Regina (December 2026) and I'm open to SWE and AI engineering roles.",
   ],
 
-  /** Work history, used by the AI agent (and anywhere else that needs it). Newest first; from the Nov 2026 resume. */
+  /** Work history, used by the AI agent (and anywhere else that needs it). Newest first; from the Dec 2026 resume. */
   experience: [
     {
       role: "Cofounder & Technical Lead",
@@ -89,64 +89,17 @@ export const site = {
       ],
     },
     {
-      role: "Founder",
-      org: "Pickup",
-      when: "May 2026 - present",
+      role: "AI Engineering Intern",
+      org: "Zetheta Algorithms Private Limited",
+      when: "Oct 2025 - Dec 2025",
       points: [
-        "Pickup (AI voice intake agent): conducted 30+ customer discovery calls across Regina, Saskatoon, Winnipeg, Calgary and Edmonton to validate intake failures in local firms.",
-        "Validated the problem with two law firms, confirming paid-search leads were dropping before consultation booking.",
-        "Built a working voice agent demo that qualifies inbound callers and books consultations into firm calendars, on Vercel and Google Cloud telephony.",
-        "Architected the missed-call recovery MVP on Twilio, the Claude API, Supabase and a Next.js dashboard.",
-        "Run direct outreach to target firms and handle technical pre-sales conversations with non-technical business owners.",
-        "Position Pickup as a multi-tenant AI receptionist for law firms and local service businesses through trypickup.dev.",
+        "Developed LLM-powered applications using Python, prompt engineering and Retrieval-Augmented Generation (RAG).",
+        "Implemented semantic search and document retrieval workflows using embeddings and vector databases.",
+        "Built AI agents with tool-calling capabilities to automate information retrieval and task execution.",
+        "Developed and integrated AI-powered REST APIs using FastAPI.",
+        "Evaluated LLM outputs for accuracy, reliability, hallucinations and responsible AI compliance.",
+        "Prepared and documented a capstone AI application, including source code, GitHub repository, technical documentation and a model evaluation report.",
       ],
-    },
-    {
-      role: "Software Engineer Intern",
-      org: "Farm Credit Canada, Regina",
-      when: "Oct 2025 - Apr 2026",
-      points: [
-        "Built backend features for internal tools in Python and TypeScript in a collaborative development environment.",
-        "Developed REST API endpoints supporting data exchange between internal systems and user-facing applications.",
-        "Tested application changes and reported defects before release to improve stability and usability.",
-        "Supported technical discovery by gathering requirements and clarifying feature scope with teammates.",
-        "Implemented data queries and validation checks to improve reliability across internal reporting workflows.",
-      ],
-    },
-    {
-      role: "Software Engineer Intern",
-      org: "Google, Toronto",
-      when: "May 2025 - Sept 2025",
-      points: [
-        "Developed and maintained backend services for Google Cloud infrastructure.",
-        "Designed scalable APIs and improved system performance.",
-        "Collaborated with cross-functional teams to ship high-impact features.",
-      ],
-    },
-    {
-      role: "Software Engineer Intern",
-      org: "Pinterest, Toronto",
-      when: "May 2024 - Sept 2024",
-      points: [
-        "Executed scoped technical tasks end to end, contributing to Pinterest products and infrastructure.",
-        "Delivered code that was documented, tested and operable in production.",
-        "Collaborated with the team on production-oriented projects supporting company goals.",
-      ],
-    },
-    {
-      role: "Web Development Intern",
-      org: "RCCG Mount Zion Parish",
-      when: "2023 - present",
-      points: [
-        "Built and maintain the parish website, owning the content workflow end to end.",
-        "Building an automated LED-screen display system for lyrics, scripture and service countdowns.",
-      ],
-    },
-    {
-      role: "Teaching Assistant, Microsoft Office & Graphics",
-      org: "IGT Tutors, Lagos",
-      when: "2022 - 2023",
-      points: ["Taught Office and Photoshop to 50+ students and gave one-on-one technical mentorship."],
     },
   ],
   education:

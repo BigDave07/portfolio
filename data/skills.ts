@@ -21,9 +21,7 @@ export const skillGroups: { title: string; items: string[] }[] = [
       "Similarity search",
       "LangChain",
       "LlamaIndex",
-      "LLM evaluation",
       "Evaluation sets",
-      "Model routing",
       "MCP",
     ],
   },
@@ -38,17 +36,6 @@ export const skillGroups: { title: string; items: string[] }[] = [
   {
     title: "ML",
     items: ["PyTorch / TensorFlow fundamentals", "scikit-learn", "pandas", "NumPy", "YOLOv8", "Tableau", "Power BI"],
-  },
-  {
-    title: "Product delivery",
-    items: [
-      "System design & architecture",
-      "API integration",
-      "Authentication & authorization",
-      "Multi-tenant architecture",
-      "Technical discovery",
-      "Testing strategy",
-    ],
   },
   {
     title: "Tooling",
